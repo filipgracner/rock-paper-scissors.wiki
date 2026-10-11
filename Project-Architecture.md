@@ -6,7 +6,7 @@ The Rock, Paper, Scissors project is a console application written in Python.
 
 ## Main File
 
-`igra.py` contains the core game logic, validates the user's choice, and tracks results.
+`rock-paper-scissors.py` contains the core game logic, validates the user's choice, and tracks results.
 
 ## Game Flow
 
